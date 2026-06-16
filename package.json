@@ -29,10 +29,12 @@
     "./root": "./",
     "./package.json": "./package.json"
   },
+  "publishConfig": {
+    "access": "public"
+  },
   "repository": {
     "type": "git",
-    "url": "https://github.com/medusajs/medusa",
-    "directory": "packages/admin/dashboard"
+    "url": "https://github.com/nolbir/dashboard"
   },
   "files": [
     "package.json",
